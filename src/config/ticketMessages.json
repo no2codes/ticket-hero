@@ -1,0 +1,3 @@
+{
+  "ticketInfoMessage": "**For Those Requesting Help:**\n- Use /ticket-close once your issue is resolved.\n- Please wait patiently for a @Helper to accept your request.\n- If no one responds, you may ping @Helper again after 30 minutes.\n- Still no help? Tag @Staff to close the ticket.\n- If there are helpers that accepted the ticket but no progress, use command `/ticket-close invalidate: no progress`\n\n**For Helpers:**\n- To take on a ticket, use the /accept command.\n*(Only accept if you can fully assist until the ticket is completed.)*\n- Once complete, points will be automatically added to your leaderboard.\n- If you have questions, or run across issues, tag @Staff"
+}

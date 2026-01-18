@@ -1,0 +1,11 @@
+{
+  "tasks": {
+    "dev": "deno run --allow-net --allow-env --allow-read --env-file=.env src/index.ts"
+  },
+  "compilerOptions": {
+    "strict": true
+  },
+  "imports": {
+   "discord.js": "npm:discord.js@14"
+  }
+}
